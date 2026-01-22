@@ -1,11 +1,55 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import Layout from "../layouts/Layout.astro";
+import Header from "../components/Header.astro";
+import Intro from "../components/Intro.astro";
+import Counter from "../components/Counter";
+import Events from "../components/Events.astro";
+import Itinerary from "../components/Itinerary.astro";
+import DressCode from "../components/DressCode.astro";
+import RsvpForm from "../components/RsvpForm";
+import SuggestedGifts from "../components/SuggestedGifts.astro";
+import Footer from "../components/Footer.astro";
 ---
 
 <Layout>
-	<Welcome />
+	<main class="bg-[#141414] h-screen w-full md:py-10 overflow-hidden flex">
+		<div
+			class="bg-[#FDFDFD] max-w-sm w-full mx-auto flex flex-col h-full min-h-0 overflow-hidden"
+		>
+			<div
+				class="flex-1 min-h-0 overflow-y-auto scrollbar-hide space-y-20 w-full"
+			>
+				<!--Header -->
+				<Header />
+
+				<!--Intro -->
+				<Intro />
+
+				<!--Fecha y contador -->
+				<div>
+					<Counter client:load />
+				</div>
+
+				<!--Eventos -->
+				<Events />
+
+				<!--Itinerario -->
+				<Itinerary />
+
+				<!--Código de vestimenta -->
+				<DressCode />
+
+				<!--Confirmación de asistencia -->
+				<div>
+					<RsvpForm client:load />
+				</div>
+
+				<!--Sugerencia de regalos -->
+				<SuggestedGifts />
+
+				<!--Footer de fotos -->
+				<Footer />
+			</div>
+		</div>
+	</main>
 </Layout>

@@ -1,0 +1,25 @@
+---
+import { eventData } from "../data/eventData";
+---
+
+<section class="flex flex-col items-center px-10 text-center w-full">
+    <p class="mb-5">Con la gracia de Dios y la bendición de nuestros padres</p>
+    <div class="flex font-semibold mb-10 space-x-2 w-full">
+        <div class="flex flex-col w-full">
+            <p>{eventData.parents.bride.father}</p>
+            <p>{eventData.parents.bride.mother}</p>
+        </div>
+        <div class="flex flex-col w-full">
+            <p>{eventData.parents.groom.father}</p>
+            <p>{eventData.parents.groom.mother}</p>
+        </div>
+    </div>
+    <p class="mb-5">Nosotros</p>
+    <div class="flex flex-col font-cinzel font-extralight uppercase">
+        <p class="text-7xl">{eventData.couple.bride.name}</p>
+        <p class="mb-3 text-3xl opacity-50">{eventData.couple.bride.lastName}</p>
+        <p class="mb-3 text-4xl">&</p>
+        <p class="text-7xl">{eventData.couple.groom.name}</p>
+        <p class="text-3xl opacity-50">{eventData.couple.groom.lastName}</p>
+    </div>
+</section>

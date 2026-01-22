@@ -1,0 +1,14 @@
+---
+import { eventData } from "../data/eventData";
+---
+
+<section class="flex flex-col">
+    <div class="bg-black flex font-cinzel items-center justify-center py-5 space-x-2 text-4xl text-white">
+        <p>{eventData.couple.bride.name.charAt(0)}</p>
+        <p class="text-3xl">&</p>
+        <p>{eventData.couple.groom.name.charAt(0)}</p>
+    </div>
+    <div>
+        <img src="./01.webp" alt="" class="grayscale">
+    </div>
+</section>
